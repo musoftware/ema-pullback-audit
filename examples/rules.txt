@@ -1,0 +1,19 @@
+# Synthetic demonstration choices, not values or results attributed to the reel.
+symbol = SYNTH
+bar_minutes = 15
+ema_fast = 9
+ema_mid = 21
+ema_slow = 50
+rsi_period = 14
+rsi_min = 45
+rsi_max = 80
+min_ema_spread_pct = 0.15
+session_start_utc = 08:00
+session_end_utc = 20:00
+stop_pct = 0.6
+target_pct = 1.2
+risk_pct = 0.5
+position_cap_pct = 25
+fee_bps = 4
+starting_cash = 10000
+max_drawdown_pct = 5
